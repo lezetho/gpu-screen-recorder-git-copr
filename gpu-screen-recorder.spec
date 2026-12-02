@@ -1,7 +1,7 @@
-%global snapshot r1549.1d4946a
+%global snapshot r1564.663efa8
 
 Name:           gpu-screen-recorder
-Version:        6.1.7
+Version:        6.2.1
 Release:        1%{dist}
 Summary:        A shadowplay-like screen recorder for Linux. The fastest screen recorder for Linux.
 # WARNING. I had to bump this because I decided to use normal versions instead of git snapshot as a version.
@@ -74,6 +74,9 @@ setcap cap_sys_admin+ep %{_bindir}/gsr-kms-server
 
 
 %changelog
+* Wed Dec 02 2026 Lezetho <hello@lezetho.xyz> - 6.2.1-1
+- Update version to 6.2.1
+
 * Tue Nov 03 2026 Lezetho <hello@lezetho.xyz> - 6.1.7-1
 - Update version to 6.1.7
 

@@ -1,7 +1,7 @@
-%global snapshot r122.cc79133
+%global snapshot r127.0397920
 
 Name:           gpu-screen-recorder-notification
-Version:        1.3.9
+Version:        1.3.11
 Release:        1%{dist}
 Summary:        A shadowplay-like screen recorder for Linux. The fastest screen recorder for Linux.
 License:        GPL-3.0-only
@@ -54,6 +54,9 @@ rm -rf %{_buildroot}%{_datadir}/gsr-notify/fonts
 %{_datadir}/gsr-notify
 
 %changelog
+* Wed Dec 02 2026 Lezetho <hello@lezetho.xyz> - 1.3.11-1
+- Update version to 1.3.11
+
 * Tue Nov 03 2026 Lezetho <hello@lezetho.xyz> - 1.3.9-1
 - Update version to 1.3.9
 
