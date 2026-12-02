@@ -49,6 +49,10 @@ rm -rf %{_buildroot}%{_datadir}/gsr-notify/fonts
 
 %files
 %license LICENSE
+%license external_licenses/LICENSE-mgl
+%license external_licenses/LICENSE-mglpp
+%license external_licenses/LICENSE-stb_image
+%license external_licenses/LICENSE-wayland-protocols
 %doc README.md
 %{_bindir}/gsr*
 %{_datadir}/gsr-notify

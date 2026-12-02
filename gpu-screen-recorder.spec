@@ -60,6 +60,11 @@ setcap cap_sys_admin+ep %{_bindir}/gsr-kms-server
 
 %files
 %license LICENSE
+%license external_licenses/LICENSE-NvFBC
+%license external_licenses/LICENSE-nvEncodeAPI
+%license external_licenses/LICENSE-sj
+%license external_licenses/LICENSE-stb_image_write
+%license external_licenses/LICENSE-wayland-protocols
 %doc README.md
 %{_datadir}/gpu-screen-recorder
 %{_bindir}/gpu-screen-recorder
