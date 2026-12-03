@@ -77,6 +77,7 @@ setcap cap_setuid+ep %{_bindir}/gsr-global-hotkeys
 %changelog
 * Wed Dec 02 2026 Lezetho <hello@lezetho.xyz> - 2.0.1-1
 - Update version to 2.0.1
+- Add ffmpeg BuildRequires
 
 * Tue Nov 03 2026 Lezetho <hello@lezetho.xyz> - 1.15.1-1
 - Update version to 1.15.1

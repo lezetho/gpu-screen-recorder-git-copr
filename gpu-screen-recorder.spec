@@ -81,6 +81,7 @@ setcap cap_sys_admin+ep %{_bindir}/gsr-kms-server
 %changelog
 * Wed Dec 02 2026 Lezetho <hello@lezetho.xyz> - 6.2.1-1
 - Update version to 6.2.1
+- Add external_licenses LICENSE files to %files
 
 * Tue Nov 03 2026 Lezetho <hello@lezetho.xyz> - 6.1.7-1
 - Update version to 6.1.7

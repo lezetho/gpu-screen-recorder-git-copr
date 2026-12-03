@@ -60,6 +60,7 @@ rm -rf %{_buildroot}%{_datadir}/gsr-notify/fonts
 %changelog
 * Wed Dec 02 2026 Lezetho <hello@lezetho.xyz> - 1.3.11-1
 - Update version to 1.3.11
+- Add external_licenses LICENSE files to %files
 
 * Tue Nov 03 2026 Lezetho <hello@lezetho.xyz> - 1.3.9-1
 - Update version to 1.3.9
