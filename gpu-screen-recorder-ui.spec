@@ -23,8 +23,10 @@ BuildRequires:  pkgconfig(xi)
 BuildRequires:  pkgconfig(xrender)
 BuildRequires:  pkgconfig(xkbcommon)
 BuildRequires:  pkgconfig(xcursor)
+BuildRequires:  pkgconfig(xext)
 BuildRequires:  pkgconfig(libglvnd)
 BuildRequires:  (ffmpeg-free-devel or ffmpeg-devel)
+BuildRequires:  pkgconfig(libva)
 BuildRequires:  pkgconfig(libpulse-simple)
 BuildRequires:  pkgconfig(wayland-scanner)
 BuildRequires:  pkgconfig(wayland-client)
@@ -77,7 +79,7 @@ setcap cap_setuid+ep %{_bindir}/gsr-global-hotkeys
 %changelog
 * Wed Dec 02 2026 Lezetho <hello@lezetho.xyz> - 2.0.1-1
 - Update version to 2.0.1
-- Add ffmpeg BuildRequires
+- Add ffmpeg, libva, and xext BuildRequires
 
 * Tue Nov 03 2026 Lezetho <hello@lezetho.xyz> - 1.15.1-1
 - Update version to 1.15.1
