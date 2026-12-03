@@ -69,8 +69,20 @@ setcap cap_setuid+ep %{_bindir}/gsr-global-hotkeys
 
 %files
 %license LICENSE
+%license external_licenses/LICENSE-Adwaita-icon-theme
+%license external_licenses/LICENSE-ananicy-rules
+%license external_licenses/LICENSE-Free-Input-Prompts
+%license external_licenses/LICENSE-Gamepad-Prompt-Asset-Pack
+%license external_licenses/LICENSE-Kenney-Input-Prompts
+%license external_licenses/LICENSE-mgl
+%license external_licenses/LICENSE-mglpp
+%license external_licenses/LICENSE-picojson
+%license external_licenses/LICENSE-PS4-Buttons
+%license external_licenses/LICENSE-stb_image
+%license external_licenses/LICENSE-wayland-protocols
 %doc README.md
 %{_bindir}/gsr*
+%{_libexecdir}/gsr-ui/*
 %{_datadir}/gsr-ui
 %{_datadir}/applications/gpu-screen-recorder.desktop
 %{_datadir}/icons/hicolor/*/*/gpu-screen-recorder.png
@@ -81,6 +93,7 @@ setcap cap_setuid+ep %{_bindir}/gsr-global-hotkeys
 * Wed Dec 02 2026 Lezetho <hello@lezetho.xyz> - 2.0.1-1
 - Update version to 2.0.1
 - Add ffmpeg, libva, xext, and egl BuildRequires
+- Add libexec helpers and external_licenses LICENSE files to %files
 
 * Tue Nov 03 2026 Lezetho <hello@lezetho.xyz> - 1.15.1-1
 - Update version to 1.15.1
